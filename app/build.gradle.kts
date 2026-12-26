@@ -4,8 +4,8 @@ plugins {
     id("com.android.application")
 }
 
-val appVersion = "1.0"
-val appCode = 1
+val appVersion = "1.1"
+val appCode = 2
 
 val keystore = rootProject.file("keystore.properties").takeIf { it.isFile }
     ?.let { file -> Properties().apply { file.inputStream().use { load(it) } } }
