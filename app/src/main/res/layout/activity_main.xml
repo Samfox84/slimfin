@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:paddingLeft="48dp" android:paddingRight="48dp"
+    android:paddingTop="24dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="SlimFin" android:textSize="28sp" android:textStyle="bold"
+            android:textColor="@color/text" android:layout_marginRight="32dp" />
+        <TextView android:id="@+id/tab_continue" style="@style/Tab" android:text="Continue" />
+        <TextView android:id="@+id/tab_films" style="@style/Tab" android:text="Films" />
+        <TextView android:id="@+id/tab_shows" style="@style/Tab" android:text="TV Shows" />
+        <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <TextView android:id="@+id/update" style="@style/Tab" android:text="Update available"
+            android:visibility="gone" />
+        <TextView android:id="@+id/settings" style="@style/Tab" android:text="Settings" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/message" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="40dp"
+        android:gravity="center" android:textColor="@color/muted" android:textSize="20sp"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/grid"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:layout_marginTop="16dp" android:clipToPadding="false"
+        android:paddingBottom="32dp" android:descendantFocusability="afterDescendants" />
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="6dp" android:layout_margin="4dp"
+    android:background="@drawable/card_bg" android:focusable="true" android:clickable="true">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/poster" android:layout_width="match_parent"
+            android:layout_height="168dp" android:scaleType="centerCrop"
+            android:background="@drawable/poster_placeholder" />
+        <View android:id="@+id/progress" android:layout_width="0dp" android:layout_height="4dp"
+            android:layout_gravity="bottom" android:background="@color/accent" />
+    </FrameLayout>
+    <TextView android:id="@+id/title" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="6dp"
+        android:maxLines="1" android:ellipsize="end" android:textSize="14sp"
+        android:textColor="@color/text" />
+    <TextView android:id="@+id/sub" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:maxLines="1" android:ellipsize="end"
+        android:textSize="12sp" android:textColor="@color/muted" />
+</LinearLayout>
